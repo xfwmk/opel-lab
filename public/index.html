@@ -748,11 +748,44 @@
       <div>
         <h2 id="projects-title">Experiments</h2>
       </div>
-      <a class="projects-profile" hidden>All experiments</a>
+      <a class="projects-profile" href="https://lab.opel.org.uk/experiments">All experiments</a>
     </header>
 
-    <p class="projects-status" role="status">Loading experiments...</p>
-    <div class="projects-grid"></div>
+    <!--
+      EXPERIMENT BOXES
+      Each box is one <a class="project-card"> block. To edit one:
+        - href="..."  -> where the box links to
+        - <h3>        -> the title
+        - <p>         -> the description / info
+        - <small>     -> the small label at the bottom of the box
+      To add a box, copy a whole <a class="project-card"> ... </a> block and paste it below.
+      To remove a box, delete its block. Boxes fill the grid automatically (3 per row on desktop).
+      For links to other websites you can add: target="_blank" rel="noopener"
+    -->
+    <div class="projects-grid">
+
+      <!-- Box 1 -->
+      <a class="project-card" href="#">
+        <h3>Experiment title</h3>
+        <p>A short description of what this experiment is and does.</p>
+        <small>Open experiment →</small>
+      </a>
+
+      <!-- Box 2 -->
+      <a class="project-card" href="#">
+        <h3>Experiment title</h3>
+        <p>A short description of what this experiment is and does.</p>
+        <small>Open experiment →</small>
+      </a>
+
+      <!-- Box 3 -->
+      <a class="project-card" href="#">
+        <h3>Experiment title</h3>
+        <p>A short description of what this experiment is and does.</p>
+        <small>Open experiment →</small>
+      </a>
+
+    </div>
     </section>
 
   </main>
